@@ -1,0 +1,245 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #faf8f5;
+    color: #333333;
+    overflow-x: hidden;
+}
+
+.topo-da-pagina {
+    background: linear-gradient(to top, transparent, rgba(207, 206, 206, 0.116));
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    position: sticky;
+
+}
+
+
+.titulo {
+    margin: 0px;
+    display: inline-block;
+    padding: 16px;
+    width: 10000px;
+    height: 70px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 41px;
+    color: #ce992f;
+    text-align: center;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+.destaque {
+    margin: 0px;
+    font-size: 18px;
+    font-style: italic;
+    color: #777777;
+    text-align: center;
+}
+hr{
+    color: #94712e;
+    width: 1000px;
+}
+
+.menu-navegacao {
+    text-align: center;
+    display: flex;
+    gap: 25px;
+    margin-top: 60px;
+    position: absolute;
+    padding: 6px;
+    
+}
+
+.menu-navegacao a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+    font-size: 14,5px;
+    display: block;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.menu-navegacao a:hover {
+    color: #ae8433;
+}
+
+.subtitulo-central {
+    text-align: center;
+    font-size: 21px;
+    margin: 40px auto;
+    max-width: 800px;
+    font-weight: 500;
+}
+
+.container-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px auto;
+    max-width: 1000px;
+    padding: 10px;
+}
+
+.container-flex img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #e6dfd5;
+    transition: transform 0.3s ease;
+}
+
+.container-flex img:hover {
+    transform: scale(1.03);
+}
+
+.categoria-titulo {
+    text-align: center;
+    font-weight: bold;
+    font-size: 23.5px;
+    color: #b58d3d;
+    margin-top: 50px;
+    margin-bottom: 10px;
+}
+
+.diferenciais {
+    max-width: 400px;
+    margin: 30px auto 100px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-left: 4px solid #b58d3d;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-bottom: 1px solid black;
+}
+
+.diferenciais h3 {
+    margin-top: 0;
+    color: #b58d3d;
+}
+
+
+.grid-info {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.bloco-tabela, .bloco-formulario {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e6dfd5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+    flex: 1;
+    min-width: 300px;
+}
+
+.bloco-tabela h3, .bloco-formulario h3 {
+    color: #b58d3d;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+.tabela th, .tabela td {
+    border: 1px solid #e6dfd5;
+    padding: 12px;
+    text-align: center;
+}
+
+.tabela th {
+    background-color: #b58d3d;
+    color: white;
+    font-weight: 600;
+}
+
+.tabela tr:nth-child(even) {
+    background-color: #fdfbf7;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario label {
+    font-weight: 600;
+    font-size: 14.5px;
+}
+
+.formulario input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.formulario input:focus {
+    border-color: #b58d3d;
+    outline: none;
+}
+
+.botao-envio {
+    background-color: #b58d3d;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 10px;
+}
+
+.botao-envio:hover {
+    background-color: #94712e;
+}
+
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #333;
+    color: #fff;
+    font-size: 14,5px;
+    margin-top: 60px;
+}
+
+.informacoes-e-contatos {
+    text-align: center;
+}
+a{
+    color:white;
+    text-decoration: none;
+}
+a:hover{
+    color: #ae8433;
+}
